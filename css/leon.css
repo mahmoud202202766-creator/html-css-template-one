@@ -8,27 +8,101 @@
 body {
   font-family: "Work Sans", sans-serif;
 }
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
 .container {
   margin-inline: auto;
   padding-inline: 15px;
 }
 /* small screen */
+/* Small */
 @media (min-width: 768px) {
   .container {
-    width: 650px;
+    width: 750px;
   }
 }
-/* medium screen */
+/* Medium */
 @media (min-width: 992px) {
   .container {
     width: 970px;
   }
 }
-/* large screen */
+/* Large */
 @media (min-width: 1200px) {
   .container {
     width: 1170px;
   }
 }
-
 /* End Global Rules */
+
+/* Start Header */
+header {
+  padding: 20px;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header img {
+  width: 60px;
+}
+header .menu {
+  direction: rtl;
+  position: relative;
+}
+header span {
+  display: block;
+  transition: 0.3s;
+  width: 30px;
+  height: 2px;
+  background-color: black;
+  margin-top: 5px;
+}
+header span:nth-child(2) {
+  width: 20px;
+}
+header .menu:hover span:nth-child(2) {
+  width: 100%;
+}
+header .menu:hover .links {
+  display: block;
+}
+
+header .menu .links {
+  position: absolute;
+  display: none;
+  top: calc(100% + 15px);
+  z-index: 1;
+}
+header .menu .links::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: 5px;
+  border-width: 20px;
+  border-style: solid;
+  border-color: transparent transparent #f6f6f6 transparent;
+}
+header .menu .links li a {
+  display: block;
+  background-color: #f6f6f6;
+  width: 220px;
+  text-align: left;
+  padding: 15px 20px;
+  color: #333;
+  transition: 0.3s;
+}
+header .menu .links li:not(:last-child) a {
+  border-bottom: 1px solid #ddd;
+}
+header .menu .links li a:hover {
+  padding-left: 30px;
+}
+
+/* End Header */
