@@ -1,25 +1,35 @@
-/* Start Vriables */
+/* Start Variables */
+:root {
+  --main-color: #10cab7;
+  --secondary-color: #2c4755;
+  --section-padding: 60px;
+  --section-background: #f6f6f6;
+  --main-transition: 0.3s;
+  --border-color: #ddd;
+  --text-color: #333;
+}
+/* End Variables */
 
-/* End Vriables */
 /* Start Global Rules */
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 body {
   font-family: "Work Sans", sans-serif;
+  color: var(--text-color);
 }
 a {
   text-decoration: none;
 }
 ul {
   list-style: none;
-  padding: 0;
 }
 .container {
   margin-inline: auto;
   padding-inline: 15px;
 }
-/* small screen */
 /* Small */
 @media (min-width: 768px) {
   .container {
@@ -41,68 +51,89 @@ ul {
 /* End Global Rules */
 
 /* Start Header */
-header {
-  padding: 20px;
+.header {
+  padding: 20px 0;
+  background-color: transparent;
+  width: 100%;
 }
-header .container {
+.header .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-header img {
+.header .logo {
   width: 60px;
+  display: block;
 }
-header .menu {
-  direction: rtl;
+.header .navigation {
   position: relative;
 }
-header span {
+.header .menu-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  width: 30px;
+  padding: 0;
+}
+.header .icon-bar {
   display: block;
-  transition: 0.3s;
+  transition: var(--main-transition);
   width: 30px;
   height: 2px;
-  background-color: black;
-  margin-top: 5px;
+  background-color: var(--text-color);
 }
-header span:nth-child(2) {
+.header .icon-bar:nth-child(2) {
   width: 20px;
 }
-header .menu:hover span:nth-child(2) {
+/* Hover effect for the icon bars */
+.header .navigation:hover .icon-bar:nth-child(2),
+.header .menu-toggle:focus .icon-bar:nth-child(2) {
   width: 100%;
 }
-header .menu:hover .links {
+/* Dropdown menu display */
+.header .navigation:hover .links,
+.header .navigation:focus-within .links {
   display: block;
 }
 
-header .menu .links {
+.header .links {
   position: absolute;
-  display: none;
   top: calc(100% + 15px);
-  z-index: 1;
+  right: 0;
+  display: none;
+  z-index: 10;
+  min-width: 220px;
+  background-color: var(--section-background);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
 }
-header .menu .links::before {
+.header .links::before {
   content: "";
   position: absolute;
   top: -20px;
   right: 5px;
-  border-width: 20px;
+  border-width: 10px;
   border-style: solid;
-  border-color: transparent transparent #f6f6f6 transparent;
+  border-color: transparent transparent var(--section-background) transparent;
 }
-header .menu .links li a {
+.header .links li:not(:last-child) a {
+  border-bottom: 1px solid var(--border-color);
+}
+.header .links li a {
   display: block;
-  background-color: #f6f6f6;
-  width: 220px;
   text-align: left;
   padding: 15px 20px;
-  color: #333;
-  transition: 0.3s;
+  color: var(--text-color);
+  transition: var(--main-transition);
 }
-header .menu .links li:not(:last-child) a {
-  border-bottom: 1px solid #ddd;
-}
-header .menu .links li a:hover {
+.header .links li a:hover,
+.header .links li a:focus {
   padding-left: 30px;
+  background-color: rgba(0, 0, 0, 0.02);
+  color: var(--main-color);
 }
-
 /* End Header */

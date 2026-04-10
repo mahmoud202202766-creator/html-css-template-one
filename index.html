@@ -1,8 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leon | Template One</title>
     <!-- Main Template CSS Style -->
     <link rel="stylesheet" href="css/leon.css" />
     <!-- Render All Elements Normally -->
@@ -16,28 +17,39 @@
       href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <title>Leon | Temlate One</title>
   </head>
   <body>
     <!-- Start Header -->
-    <header>
+    <header class="header">
       <div class="container">
-        <img src="./images/logo.png" alt="logo" />
-        <div class="menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <a href="#" aria-label="Home" class="logo-link">
+          <img src="./images/logo.png" alt="Leon Template Logo" class="logo" />
+        </a>
+        <div class="navigation" aria-label="Main Navigation">
+          <button class="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
           <nav class="links">
             <ul>
-              <li><a href="#">Services</a></li>
-              <li><a href="#">Protfolio</a></li>
-              <li><a href="#">About</a></li>
-              <li><a href="#">Contact</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
           </nav>
         </div>
       </div>
     </header>
     <!-- End Header -->
+
+    <!-- Start Main Content -->
+    <main>
+      <!-- Start Landing Section -->
+      
+      <!-- End Landing Section -->
+    </main>
+    <!-- End Main Content -->
   </body>
 </html>
