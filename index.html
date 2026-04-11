@@ -60,45 +60,47 @@
       <!-- End Landing -->
 
       <!-- Start Features -->
-      <section class="features">
+      <section class="features" id="features" aria-label="Features">
         <div class="container">
-          <div class="content">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <article class="feature-card">
+            <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
             <h3>Tell Us Your Idea</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut lab
             </p>
-          </div>
-          <div class="content">
-            <i class="fa-regular fa-gem"></i>
+          </article>
+          <article class="feature-card">
+            <i class="fa-regular fa-gem" aria-hidden="true"></i>
             <h3>We Will Do All The Work</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut lab
             </p>
-          </div>
-          <div class="content">
-            <i class="fa-solid fa-earth-asia"></i>
+          </article>
+          <article class="feature-card">
+            <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
             <h3>Your Product is Worldwide</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut lab
             </p>
-          </div>
+          </article>
         </div>
       </section>
       <!-- End Features -->
 
       <!-- Start Services -->
-      <section class="services" id="services">
+      <section class="services" id="services" aria-labelledby="services-title">
         <div class="container">
-          <h2 class="special-heading">Services</h2>
-          <p>Don't be busy, be productive</p>
+          <header class="section-header">
+            <h2 class="special-heading" id="services-title">Services</h2>
+            <p>Don't be busy, be productive</p>
+          </header>
           <div class="services-content">
-            <div class="our-services">
-              <div class="srv">
-                <i class="fa-solid fa-palette"></i>
+            <div class="services-grid">
+              <article class="service-card">
+                <i class="fa-solid fa-palette" aria-hidden="true"></i>
                 <div class="text">
                   <h3>Graphic Design</h3>
                   <p>
@@ -107,9 +109,9 @@
                     and illustration.
                   </p>
                 </div>
-              </div>
-              <div class="srv">
-                <i class="fa-brands fa-sketch"></i>
+              </article>
+              <article class="service-card">
+                <i class="fa-brands fa-sketch" aria-hidden="true"></i>
                 <div class="text">
                   <h3>Web Design</h3>
                   <p>
@@ -117,9 +119,9 @@
                     in the production and maintenance of websites.
                   </p>
                 </div>
-              </div>
-              <div class="srv">
-                <i class="fa-solid fa-draw-polygon"></i>
+              </article>
+              <article class="service-card">
+                <i class="fa-solid fa-draw-polygon" aria-hidden="true"></i>
                 <div class="text">
                   <h3>UI & UX</h3>
                   <p>
@@ -128,9 +130,9 @@
                     provided in the interaction.
                   </p>
                 </div>
-              </div>
-              <div class="srv">
-                <i class="fa-solid fa-pen-ruler"></i>
+              </article>
+              <article class="service-card">
+                <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
                 <div class="text">
                   <h3>Web Development</h3>
                   <p>
@@ -138,11 +140,11 @@
                     developing a web site for the Internet or an intranet.
                   </p>
                 </div>
-              </div>
+              </article>
             </div>
-            <div class="image">
-              <img src="./images/services.jpg" alt="services" />
-            </div>
+            <figure class="image">
+              <img src="./images/services.jpg" alt="A person working creatively on a tablet" />
+            </figure>
           </div>
         </div>
       </section>

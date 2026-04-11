@@ -49,28 +49,39 @@ ul {
   }
 }
 
-.special-heading {
-  color: #ebeced;
-  font-size: 100px;
+/* Start Components */
+.section-header {
   text-align: center;
+  margin-bottom: 60px;
+}
+.section-header .special-heading {
+  color: transparent;
+  -webkit-text-stroke: 1px #ebeced;
+  font-size: 100px;
   font-weight: 800;
   letter-spacing: -3px;
   margin: 0;
+  text-transform: uppercase;
 }
-.special-heading + p {
-  color: #797979;
-  text-align: center;
+.section-header p {
+  background: linear-gradient(to right, var(--main-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
   font-size: 20px;
   margin-top: -30px;
+  font-weight: 600;
+  letter-spacing: 2px;
 }
 @media (max-width: 767px) {
-  .special-heading {
+  .section-header .special-heading {
     font-size: 60px;
   }
-  .special-heading + p {
+  .section-header p {
     margin-top: -20px;
   }
 }
+/* End Components */
 /* End Global Rules */
 
 /* Start Header */
@@ -201,22 +212,37 @@ ul {
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 20px;
 }
-.features .container .content {
-  padding: 20px;
+.features .container .feature-card {
+  padding: 40px 20px;
   text-align: center;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+  transition: var(--main-transition);
 }
-.features .container .content i {
+.features .container .feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+.features .container .feature-card i {
   color: var(--main-color);
-  font-size: 50px;
+  font-size: 60px;
+  margin-bottom: 25px;
+  display: inline-block;
+  transition: transform var(--main-transition);
 }
-.features .container .content h3 {
+.features .container .feature-card:hover i {
+  transform: translateY(-5px) scale(1.1);
+}
+.features .container .feature-card h3 {
   font-weight: 800;
-  margin: 30px 0;
+  margin: 0 0 20px;
 }
-.features .container .content p {
+.features .container .feature-card p {
   color: #777;
   line-height: 1.8;
   font-size: 17px;
+  margin: 0;
 }
 /* End Features */
 
@@ -232,36 +258,57 @@ ul {
   gap: 20px;
   margin-top: 100px;
 }
-.services .services-content .our-services {
+.services .services-content .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 20px;
 }
-.services .services-content .our-services .srv {
+.services .services-content .services-grid .service-card {
   display: flex;
-  gap: 20px;
+  gap: 25px;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.03);
+  transition: var(--main-transition);
+  border: 1px solid transparent;
+}
+.services .services-content .services-grid .service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  border-color: var(--main-color);
 }
 @media (max-width: 767px) {
-  .services .services-content .our-services .srv {
+  .services .services-content .services-grid .service-card {
     flex-direction: column;
     text-align: center;
     align-items: center;
   }
 }
-.services .services-content .our-services .srv i {
+.services .services-content .services-grid .service-card i {
+  font-size: 35px;
   color: var(--main-color);
-  font-size: 30px;
+  flex-basis: 50px;
+  transition: var(--main-transition);
 }
-.services .services-content .our-services .srv .text {
+.services .services-content .services-grid .service-card:hover i {
+  transform: rotate(5deg) scale(1.1);
+}
+.services .services-content .services-grid .service-card .text {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px;
 }
-
-.services .services-content .our-services .srv .text p {
+.services .services-content .services-grid .service-card .text h3 {
+  margin: 0;
+  font-weight: 800;
+}
+.services .services-content .services-grid .service-card .text p {
   color: #444;
   line-height: 1.8;
   font-weight: 300;
+  margin: 0;
 }
 .services .services-content .image {
   position: relative;
