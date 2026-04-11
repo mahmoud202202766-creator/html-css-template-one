@@ -141,10 +141,10 @@ ul {
 /* Start Landing Section */
 .landing {
   background-image: url("../images/landing.jpg");
+  height: calc(100vh - 64px);
   background-size: cover;
   background-position: center;
   background-color: var(--section-background);
-  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -167,3 +167,32 @@ ul {
   margin: 15px 0 0;
 }
 /* End Landing Section */
+/* Start Features */
+.features {
+  background-color: var(--section-background);
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+}
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.features .container .content {
+  padding: 20px;
+  text-align: center;
+}
+.features .container .content i {
+  color: var(--main-color);
+  font-size: 50px;
+}
+.features .container .content h3 {
+  font-weight: 800;
+  margin: 30px 0;
+}
+.features .container .content p {
+  color: #777;
+  line-height: 1.8;
+  font-size: 17px;
+}
+/* End Features */
